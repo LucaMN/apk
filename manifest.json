@@ -1,0 +1,21 @@
+{
+  "name": "Calculadora Dólar",
+  "short_name": "CalcDolar",
+  "description": "Calculadora de ganancias en dólar",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#4CAF50",
+  "theme_color": "#4CAF50",
+  "icons": [
+    {
+      "src": "https://via.placeholder.com/192x192/4CAF50/white?text=💵",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://via.placeholder.com/512x512/4CAF50/white?text=💵",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
